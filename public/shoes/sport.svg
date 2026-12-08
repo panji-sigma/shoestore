@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Ilustrasi sepatu olahraga">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9e8e5"/><stop offset="1" stop-color="#cfcdc7"/></linearGradient>
+    <linearGradient id="up" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17171a"/><stop offset="1" stop-color="#2c2c32"/></linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="374" rx="220" ry="14" fill="#0b0b0c" opacity=".15"/>
+  <!-- sole with studs -->
+  <path d="M70 326 L70 344 Q72 368 110 370 L502 370 Q552 368 556 332 L556 318 Z" fill="#f6f4ef" stroke="#bdb8a9" stroke-width="3"/>
+  <g fill="#b4894a"><rect x="120" y="366" width="30" height="8" rx="3"/><rect x="220" y="366" width="30" height="8" rx="3"/><rect x="340" y="366" width="30" height="8" rx="3"/><rect x="450" y="366" width="30" height="8" rx="3"/></g>
+  <!-- upper -->
+  <path d="M80 326 L80 214 Q82 164 126 154 L214 150 Q240 192 300 198 L404 214 Q526 236 556 304 L556 326 Z" fill="url(#up)"/>
+  <!-- bold diagonal panel -->
+  <path d="M250 326 L330 206 L404 214 Q470 224 510 252 L430 326 Z" fill="#f6f4ef"/>
+  <path d="M290 326 L350 236 L388 240 L330 326 Z" fill="#b4894a"/>
+  <!-- tongue and laces -->
+  <path d="M126 154 L214 148 Q230 118 266 110 L286 146 L250 188 Z" fill="#3a3a41"/>
+  <g stroke="#f6f4ef" stroke-width="7" stroke-linecap="round">
+    <path d="M240 162 L272 188"/><path d="M266 148 L300 174"/><path d="M294 142 L330 166"/>
+  </g>
+</svg>

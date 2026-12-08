@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Ilustrasi sneakers">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1eee7"/><stop offset="1" stop-color="#dcd8cc"/></linearGradient>
+    <linearGradient id="up" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#e4e0d6"/></linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="372" rx="215" ry="16" fill="#0b0b0c" opacity=".12"/>
+  <!-- sole -->
+  <path d="M72 318 L72 340 Q74 366 112 368 L498 368 Q548 366 552 330 L552 314 Z" fill="#fff" stroke="#c9c4b6" stroke-width="3"/>
+  <path d="M74 346 L550 346" stroke="#b4894a" stroke-width="6"/>
+  <!-- upper -->
+  <path d="M82 318 L82 218 Q84 170 128 160 L212 154 Q238 196 298 202 L400 218 Q520 238 552 296 L552 318 Z" fill="url(#up)" stroke="#bdb8a9" stroke-width="3"/>
+  <!-- toe cap -->
+  <path d="M410 222 Q520 240 552 296 L552 318 L420 318 Q440 270 410 222 Z" fill="#f6f4ef" stroke="#bdb8a9" stroke-width="3"/>
+  <!-- heel patch -->
+  <path d="M82 218 Q84 170 128 160 L150 158 L150 318 L82 318 Z" fill="#0b0b0c"/>
+  <!-- tongue & collar -->
+  <path d="M150 158 L212 150 Q226 120 262 112 L282 150 L246 190 Z" fill="#17171a"/>
+  <!-- laces -->
+  <g stroke="#0b0b0c" stroke-width="7" stroke-linecap="round">
+    <path d="M238 166 L270 192"/><path d="M264 150 L298 178"/><path d="M290 142 L328 168"/><path d="M318 144 L360 172"/>
+  </g>
+  <!-- side stripe -->
+  <path d="M188 300 Q250 238 330 248 Q290 276 232 304 Z" fill="#b4894a"/>
+</svg>

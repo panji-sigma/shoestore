@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Ilustrasi sepatu casual">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3efe6"/><stop offset="1" stop-color="#ded8c8"/></linearGradient>
+    <linearGradient id="up" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3a52"/><stop offset="1" stop-color="#1c2538"/></linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="372" rx="210" ry="13" fill="#0b0b0c" opacity=".13"/>
+  <!-- sole -->
+  <path d="M84 336 L84 350 Q88 368 118 368 L500 368 Q538 366 542 340 L542 330 Z" fill="#f6f4ef" stroke="#bdb8a9" stroke-width="3"/>
+  <!-- upper (loafer) -->
+  <path d="M90 336 Q84 262 112 232 Q150 224 188 238 Q226 200 286 206 Q380 214 452 262 Q530 296 542 330 L542 336 Z" fill="url(#up)"/>
+  <!-- vamp stitching -->
+  <path d="M330 232 Q410 244 470 292" stroke="#b4894a" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <!-- strap -->
+  <path d="M250 214 Q300 206 350 222 L346 246 Q298 232 254 240 Z" fill="#b4894a"/>
+  <!-- opening -->
+  <path d="M112 232 Q150 224 188 238 Q226 200 286 206 Q220 208 190 246 Q150 232 112 240 Z" fill="#0b0b0c" opacity=".8"/>
+  <!-- heel -->
+  <path d="M90 336 Q84 262 112 232 L134 236 L130 336 Z" fill="#0f1623"/>
+</svg>

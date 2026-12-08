@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Ilustrasi sepatu lari">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eceae4"/><stop offset="1" stop-color="#d3d0c6"/></linearGradient>
+    <linearGradient id="up" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b2b31"/><stop offset="1" stop-color="#4a4a52"/></linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="376" rx="220" ry="14" fill="#0b0b0c" opacity=".14"/>
+  <!-- thick cushioned sole -->
+  <path d="M64 322 Q60 372 120 374 L494 374 Q556 372 560 322 L560 306 Q420 326 300 318 Q170 312 64 300 Z" fill="#f6f4ef" stroke="#bdb8a9" stroke-width="3"/>
+  <path d="M70 342 Q300 362 556 340" stroke="#b4894a" stroke-width="7" fill="none"/>
+  <!-- mesh upper -->
+  <path d="M78 306 Q70 214 112 176 L200 160 Q232 206 296 206 L410 218 Q530 240 562 300 L562 312 Q420 330 300 322 Q170 316 78 306 Z" fill="url(#up)"/>
+  <!-- mesh dots -->
+  <g fill="#8a8a94" opacity=".55">
+    <circle cx="300" cy="250" r="4"/><circle cx="326" cy="252" r="4"/><circle cx="352" cy="256" r="4"/><circle cx="378" cy="262" r="4"/>
+    <circle cx="312" cy="272" r="4"/><circle cx="338" cy="274" r="4"/><circle cx="364" cy="279" r="4"/><circle cx="390" cy="285" r="4"/>
+    <circle cx="326" cy="292" r="4"/><circle cx="352" cy="294" r="4"/><circle cx="378" cy="299" r="4"/>
+  </g>
+  <!-- heel & overlays -->
+  <path d="M78 306 Q70 214 112 176 L150 170 L146 310 Z" fill="#0b0b0c"/>
+  <path d="M200 160 Q232 206 296 206 L410 218 L396 232 Q310 224 262 224 Q214 214 190 170 Z" fill="#b4894a"/>
+  <!-- laces -->
+  <g stroke="#f6f4ef" stroke-width="6" stroke-linecap="round">
+    <path d="M236 176 L262 198"/><path d="M262 166 L290 188"/><path d="M290 164 L322 188"/><path d="M320 168 L354 192"/>
+  </g>
+</svg>

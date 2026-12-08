@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Ilustrasi sepatu formal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1efe9"/><stop offset="1" stop-color="#d9d5c9"/></linearGradient>
+    <linearGradient id="up" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a22"/><stop offset="0.5" stop-color="#1b1411"/><stop offset="1" stop-color="#0d0908"/></linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <ellipse cx="300" cy="364" rx="215" ry="12" fill="#0b0b0c" opacity=".16"/>
+  <!-- thin leather sole + heel -->
+  <path d="M92 334 L92 342 Q96 356 120 356 L512 356 Q552 354 556 336 L556 330 Z" fill="#2a1d16"/>
+  <rect x="96" y="334" width="78" height="30" rx="4" fill="#1b1411"/>
+  <!-- upper: sleek oxford -->
+  <path d="M96 334 Q88 262 118 224 Q150 214 186 226 Q238 196 296 202 Q392 210 468 258 Q542 290 556 326 L556 334 Z" fill="url(#up)"/>
+  <!-- toe cap seam -->
+  <path d="M410 232 Q462 268 482 322" stroke="#5a463a" stroke-width="3" fill="none"/>
+  <!-- eyelet panel & laces -->
+  <path d="M190 226 Q238 196 296 202 L330 214 Q270 222 232 252 Z" fill="#26191a"/>
+  <g stroke="#b4894a" stroke-width="5" stroke-linecap="round">
+    <path d="M232 220 L252 236"/><path d="M256 212 L276 228"/><path d="M280 208 L302 224"/>
+  </g>
+  <!-- shine -->
+  <path d="M300 238 Q400 250 470 300" stroke="#fff" stroke-opacity=".22" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>
