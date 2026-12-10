@@ -8,11 +8,11 @@ import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import { listCategories, listProducts } from '../services/catalog'
 
 const CAT_IMG = {
-  sneakers: '/shoes/sneakers.svg',
-  'running-shoes': '/shoes/running.svg',
-  'casual-shoes': '/shoes/casual.svg',
-  'sport-shoes': '/shoes/sport.svg',
-  'formal-shoes': '/shoes/formal.svg',
+  sneakers: '/shoes/sneakers.jpg',
+  'running-shoes': '/shoes/running.jpg',
+  'casual-shoes': '/shoes/casual.jpg',
+  'sport-shoes': '/shoes/sport.jpg',
+  'formal-shoes': '/shoes/formal.jpg',
 }
 
 function Grid({ loading, products }) {
@@ -62,7 +62,7 @@ export default function Home() {
           <div className="relative">
             <div className="absolute -inset-4 rounded-[2rem] bg-brass/20 blur-3xl" aria-hidden="true" />
             <div className="relative overflow-hidden rounded-[2rem] border border-white/10">
-              <ShoeImage src={hero?.image || '/shoes/sneakers.svg'} alt={hero?.name || 'Sepatu unggulan'} className="aspect-[4/3] w-full" loading="eager" />
+              <ShoeImage src={hero?.image || '/shoes/sneakers.jpg'} alt={hero?.name || 'Sepatu unggulan'} className="aspect-[4/3] w-full" loading="eager" />
               {hero && (
                 <Link to={`/products/${hero.slug}`} className="absolute bottom-4 left-4 right-4 flex items-center justify-between rounded-2xl bg-white/95 px-4 py-3 text-ink backdrop-blur">
                   <span className="text-sm font-semibold">{hero.name}</span>
@@ -119,7 +119,7 @@ export default function Home() {
             <p className="mt-3 text-sm text-ink/70">Buat akun untuk menyimpan keranjang, mengisi alamat sekali saja, dan memantau status pesanan.</p>
             <Link to="/register" className="btn btn-primary mt-6">Buat akun</Link>
           </div>
-          <ShoeImage src="/shoes/running.svg" alt="" className="absolute -right-10 top-1/2 hidden w-[420px] -translate-y-1/2 rotate-[-6deg] rounded-3xl opacity-90 md:block" />
+          <ShoeImage src="/shoes/running.jpg" alt="" className="absolute -right-10 top-1/2 hidden w-[420px] -translate-y-1/2 rotate-[-6deg] rounded-3xl opacity-90 md:block" />
         </div>
       </section>
 

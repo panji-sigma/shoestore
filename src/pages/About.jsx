@@ -20,7 +20,7 @@ export default function About() {
           </p>
           <Link to="/products" className="btn btn-primary mt-7">Mulai belanja</Link>
         </div>
-        <ShoeImage src="/shoes/formal.svg" alt="" className="aspect-[4/3] w-full rounded-3xl border border-ink/10" />
+        <ShoeImage src="/shoes/about.jpg" alt="" className="aspect-[4/3] w-full rounded-3xl border border-ink/10" />
       </div>
 
       <div className="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

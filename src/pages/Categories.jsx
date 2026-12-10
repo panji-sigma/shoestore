@@ -7,11 +7,11 @@ import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import { listCategories } from '../services/catalog'
 
 const CAT_IMG = {
-  sneakers: '/shoes/sneakers.svg',
-  'running-shoes': '/shoes/running.svg',
-  'casual-shoes': '/shoes/casual.svg',
-  'sport-shoes': '/shoes/sport.svg',
-  'formal-shoes': '/shoes/formal.svg',
+  sneakers: '/shoes/sneakers.jpg',
+  'running-shoes': '/shoes/running.jpg',
+  'casual-shoes': '/shoes/casual.jpg',
+  'sport-shoes': '/shoes/sport.jpg',
+  'formal-shoes': '/shoes/formal.jpg',
 }
 
 export default function Categories() {
