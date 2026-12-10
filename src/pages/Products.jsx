@@ -25,7 +25,9 @@ export default function Products() {
   const debounced = useDebounce(search)
 
   // Sinkronkan input saat URL berubah dari luar (mis. pencarian di navbar)
-  useEffect(() => setSearch(q), [q])
+  useEffect(() => {
+  setSearch(q)
+}, [q])
   useEffect(() => { setMinV(min); setMaxV(max) }, [min, max])
 
   const update = (patch) => {
